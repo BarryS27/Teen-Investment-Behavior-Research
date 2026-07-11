@@ -1,3 +1,5 @@
+*I've always been planning to do this one, but sadly I had no time for it.*
+
 # Teen Investment Behavior: Financial Literacy, Risk Preference, and Social-Media Influence
 
 ## 🎯 Research Question
